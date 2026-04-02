@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Soulot - Ritual de Metamorfosis</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="menu-soulot">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#historia">La Metamorfosis</a></li>
+            <li><a href="#aroma">El Viaje</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div id="contenedor">
+        <header id="inicio">
+            <h1>SOULOT</h1>
+            <p class="tagline">"Encapsula tu esencia, descubre tu belleza"</p>
+        </header>
+        
+        <div id="frasco" onclick="iniciarRitual()">
+            <img src="portada.jpg" alt="Flor de loto tallada en cristal" id="imagen-portada">
+        </div>
+
+        <p id="instruccion">Toca la joya de cristal para iniciar el ritual</p>
+
+        <div id="historia" class="oculto">
+            <h2 class="frase-oro">"No tememos al cambio, porque de él creamos nuestra luz."</h2>
+            <p class="descripcion-campana">
+                Soulot es la materialización de la transformación. El loto no es bello a pesar del pantano, 
+                sino que su belleza es el resultado de procesar ese entorno.
+            </p>
+        </div>
+
+        <div id="aroma" class="oculto">
+            <hr class="separador">
+            <h3>Su olor es un viaje reconfortante</h3>
+            <div class="notas-aroma">
+                <div class="nota">
+                    <span class="tiempo">Al principio:</span>
+                    <p>Es como respirar hondo después de una lluvia fresca. Te da una sensación de limpieza, paz y renovación instantánea.</p>
+                </div>
+                <div class="nota">
+                    <span class="tiempo">Al momento:</span>
+                    <p>Como si una flor preciosa se estuviera abriendo en tu propia piel. Delicado y femenino, como una caricia cálida.</p>
+                </div>
+                <div class="nota">
+                    <span class="tiempo">Al final:</span>
+                    <p>Dulzura profunda que dura horas. Te acompaña en silencio, recordándote tu propia fuerza.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="contacto" class="oculto">
+            <hr class="separador">
+            <h3>Únete al Ritual</h3>
+            <p>Disponible en boutiques exclusivas.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SOULOT Parfums • Brandstorm</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
